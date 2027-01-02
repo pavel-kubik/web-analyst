@@ -2,7 +2,7 @@
   "site": "firmometr",
   "name": "firmometr.cz",
   "domain": "https://firmometr.cz",
-  "measured_at": "2027-01-01T12:51:52.250422+00:00",
+  "measured_at": "2027-01-02T11:30:45.110714+00:00",
   "discovery": {
     "sitemaps": [
       "https://firmometr.cz/sitemap.xml"
@@ -68,10 +68,10 @@
           "final_url": "https://firmometr.cz/",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.145,
-          "total_s": 0.148,
+          "ttfb_s": 0.176,
+          "total_s": 0.178,
           "headers": {
-            "cf-ray": "a731bf54f80c54db-PDX",
+            "cf-ray": "a73982903f8d3997-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -91,10 +91,10 @@
           "final_url": "https://firmometr.cz/",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.091,
-          "total_s": 0.094,
+          "ttfb_s": 0.101,
+          "total_s": 0.103,
           "headers": {
-            "cf-ray": "a731bf560823b395-PDX",
+            "cf-ray": "a73982917e4b5414-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -114,10 +114,10 @@
           "final_url": "https://firmometr.cz/",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.079,
-          "total_s": 0.081,
+          "ttfb_s": 0.153,
+          "total_s": 0.157,
           "headers": {
-            "cf-ray": "a731bf56ba609d6b-PDX",
+            "cf-ray": "a73982923f513ea6-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -137,10 +137,10 @@
           "final_url": "https://firmometr.cz/",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.091,
-          "total_s": 0.094,
+          "ttfb_s": 0.101,
+          "total_s": 0.104,
           "headers": {
-            "cf-ray": "a731bf575dcec146-PDX",
+            "cf-ray": "a739829358156a8a-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -160,10 +160,10 @@
           "final_url": "https://firmometr.cz/",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.099,
-          "total_s": 0.101,
+          "ttfb_s": 0.129,
+          "total_s": 0.132,
           "headers": {
-            "cf-ray": "a731bf581d623d1b-PDX",
+            "cf-ray": "a73982941a96d707-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -198,21 +198,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.682,
+            "time_to_real_content_s": 0.633,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/",
             "final_title": "Firmometr – Kontrola firmy a IČO zdarma | ARES, insolvence, DPH",
             "perf": {
-              "ttfb_ms": 96,
-              "fcp_ms": 216,
-              "dom_content_loaded_ms": 241,
-              "load_ms": 653,
-              "lcp_ms": 216,
+              "ttfb_ms": 131,
+              "fcp_ms": 400,
+              "dom_content_loaded_ms": 463,
+              "load_ms": 608,
+              "lcp_ms": 400,
               "cls": 0.003,
-              "transfer_bytes": 19588,
+              "transfer_bytes": 19680,
               "resource_count": 26,
-              "page_bytes": 782096
+              "page_bytes": 782166
             },
             "console_error_count": 0,
             "console_errors": [],
@@ -236,21 +236,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.289,
+            "time_to_real_content_s": 0.306,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/",
             "final_title": "Firmometr – Kontrola firmy a IČO zdarma | ARES, insolvence, DPH",
             "perf": {
-              "ttfb_ms": 52,
-              "fcp_ms": 116,
-              "dom_content_loaded_ms": 183,
-              "load_ms": 237,
-              "lcp_ms": 116,
+              "ttfb_ms": 67,
+              "fcp_ms": 152,
+              "dom_content_loaded_ms": 204,
+              "load_ms": 278,
+              "lcp_ms": 152,
               "cls": 0.003,
-              "transfer_bytes": 19247,
+              "transfer_bytes": 19196,
               "resource_count": 26,
-              "page_bytes": 19847
+              "page_bytes": 19796
             },
             "console_error_count": 0,
             "console_errors": [],
@@ -277,21 +277,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.785,
+            "time_to_real_content_s": 0.801,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/",
             "final_title": "Firmometr – Kontrola firmy a IČO zdarma | ARES, insolvence, DPH",
             "perf": {
-              "ttfb_ms": 92,
-              "fcp_ms": 197,
-              "dom_content_loaded_ms": 346,
-              "load_ms": 741,
-              "lcp_ms": 197,
+              "ttfb_ms": 91,
+              "fcp_ms": 191,
+              "dom_content_loaded_ms": 329,
+              "load_ms": 619,
+              "lcp_ms": 191,
               "cls": null,
-              "transfer_bytes": 19665,
+              "transfer_bytes": 19624,
               "resource_count": 33,
-              "page_bytes": 782982
+              "page_bytes": 782706
             },
             "console_error_count": 0,
             "console_errors": [],
@@ -315,21 +315,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.36,
+            "time_to_real_content_s": 0.45,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/",
             "final_title": "Firmometr – Kontrola firmy a IČO zdarma | ARES, insolvence, DPH",
             "perf": {
-              "ttfb_ms": 60,
-              "fcp_ms": 112,
-              "dom_content_loaded_ms": 194,
-              "load_ms": 332,
-              "lcp_ms": 112,
+              "ttfb_ms": 83,
+              "fcp_ms": 144,
+              "dom_content_loaded_ms": 268,
+              "load_ms": 411,
+              "lcp_ms": 144,
               "cls": null,
-              "transfer_bytes": 19228,
-              "resource_count": 33,
-              "page_bytes": 28404
+              "transfer_bytes": 19211,
+              "resource_count": 38,
+              "page_bytes": 29824
             },
             "console_error_count": 0,
             "console_errors": [],
@@ -356,21 +356,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.581,
+            "time_to_real_content_s": 0.522,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/",
             "final_title": "Firmometr – Kontrola firmy a IČO zdarma | ARES, insolvence, DPH",
             "perf": {
-              "ttfb_ms": 98,
-              "fcp_ms": 188,
-              "dom_content_loaded_ms": 215,
-              "load_ms": 553,
-              "lcp_ms": 188,
+              "ttfb_ms": 136,
+              "fcp_ms": 236,
+              "dom_content_loaded_ms": 293,
+              "load_ms": 491,
+              "lcp_ms": 236,
               "cls": 0.003,
-              "transfer_bytes": 19635,
+              "transfer_bytes": 19653,
               "resource_count": 26,
-              "page_bytes": 782201
+              "page_bytes": 782139
             },
             "console_error_count": 0,
             "console_errors": [],
@@ -394,21 +394,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.32,
+            "time_to_real_content_s": 0.316,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/",
             "final_title": "Firmometr – Kontrola firmy a IČO zdarma | ARES, insolvence, DPH",
             "perf": {
-              "ttfb_ms": 58,
-              "fcp_ms": 144,
-              "dom_content_loaded_ms": 167,
-              "load_ms": 292,
-              "lcp_ms": 144,
+              "ttfb_ms": 66,
+              "fcp_ms": 156,
+              "dom_content_loaded_ms": 213,
+              "load_ms": 257,
+              "lcp_ms": 156,
               "cls": 0.003,
-              "transfer_bytes": 19197,
-              "resource_count": 27,
-              "page_bytes": 20097
+              "transfer_bytes": 19171,
+              "resource_count": 26,
+              "page_bytes": 19771
             },
             "console_error_count": 0,
             "console_errors": [],
@@ -430,10 +430,10 @@
           "final_url": "https://firmometr.cz/en/",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.076,
-          "total_s": 0.08,
+          "ttfb_s": 0.176,
+          "total_s": 0.179,
           "headers": {
-            "cf-ray": "a731bf946aa7e8e9-PDX",
+            "cf-ray": "a73982d98a5012c9-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -468,21 +468,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.511,
+            "time_to_real_content_s": 0.477,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en",
             "final_title": "Firmometr – Free Czech Company Check | ARES, insolvency, VAT",
             "perf": {
-              "ttfb_ms": 94,
-              "fcp_ms": 188,
-              "dom_content_loaded_ms": 221,
-              "load_ms": 483,
-              "lcp_ms": 188,
+              "ttfb_ms": 113,
+              "fcp_ms": 220,
+              "dom_content_loaded_ms": 276,
+              "load_ms": 451,
+              "lcp_ms": 220,
               "cls": 0.002,
-              "transfer_bytes": 19311,
+              "transfer_bytes": 19229,
               "resource_count": 26,
-              "page_bytes": 781027
+              "page_bytes": 780863
             },
             "console_error_count": 0,
             "console_errors": []
@@ -505,21 +505,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.261,
+            "time_to_real_content_s": 0.359,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en",
             "final_title": "Firmometr – Free Czech Company Check | ARES, insolvency, VAT",
             "perf": {
-              "ttfb_ms": 36,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 154,
-              "load_ms": 207,
-              "lcp_ms": 96,
+              "ttfb_ms": 83,
+              "fcp_ms": 164,
+              "dom_content_loaded_ms": 229,
+              "load_ms": 295,
+              "lcp_ms": 164,
               "cls": 0.002,
-              "transfer_bytes": 18871,
+              "transfer_bytes": 18833,
               "resource_count": 26,
-              "page_bytes": 19471
+              "page_bytes": 19433
             },
             "console_error_count": 0,
             "console_errors": []
@@ -540,10 +540,10 @@
           "final_url": "https://firmometr.cz/ceny",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.142,
-          "total_s": 0.144,
+          "ttfb_s": 0.16,
+          "total_s": 0.163,
           "headers": {
-            "cf-ray": "a731bfa91fad69d7-PDX",
+            "cf-ray": "a73982f06f16206c-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -578,21 +578,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.535,
+            "time_to_real_content_s": 0.555,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/ceny",
             "final_title": "Ceník — Firmometr | Monitoring a prověřování firem",
             "perf": {
-              "ttfb_ms": 96,
-              "fcp_ms": 184,
-              "dom_content_loaded_ms": 212,
-              "load_ms": 508,
-              "lcp_ms": 184,
+              "ttfb_ms": 102,
+              "fcp_ms": 216,
+              "dom_content_loaded_ms": 246,
+              "load_ms": 524,
+              "lcp_ms": 216,
               "cls": 0.001,
-              "transfer_bytes": 18156,
+              "transfer_bytes": 18152,
               "resource_count": 25,
-              "page_bytes": 744253
+              "page_bytes": 744312
             },
             "console_error_count": 0,
             "console_errors": []
@@ -615,21 +615,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.264,
+            "time_to_real_content_s": 0.329,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/ceny",
             "final_title": "Ceník — Firmometr | Monitoring a prověřování firem",
             "perf": {
-              "ttfb_ms": 33,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 142,
-              "load_ms": 239,
-              "lcp_ms": 96,
+              "ttfb_ms": 61,
+              "fcp_ms": 144,
+              "dom_content_loaded_ms": 190,
+              "load_ms": 300,
+              "lcp_ms": 144,
               "cls": 0.001,
-              "transfer_bytes": 17715,
-              "resource_count": 27,
-              "page_bytes": 18915
+              "transfer_bytes": 17670,
+              "resource_count": 25,
+              "page_bytes": 18270
             },
             "console_error_count": 0,
             "console_errors": []
@@ -650,10 +650,10 @@
           "final_url": "https://firmometr.cz/en/ceny",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.149,
-          "total_s": 0.151,
+          "ttfb_s": 0.089,
+          "total_s": 0.092,
           "headers": {
-            "cf-ray": "a731bfbe2bfc9314-PDX",
+            "cf-ray": "a7398306da551011-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -688,21 +688,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.489,
+            "time_to_real_content_s": 0.455,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/ceny",
             "final_title": "Pricing — Firmometr | Czech Company Monitoring",
             "perf": {
-              "ttfb_ms": 102,
-              "fcp_ms": 192,
-              "dom_content_loaded_ms": 211,
-              "load_ms": 458,
-              "lcp_ms": 476,
+              "ttfb_ms": 91,
+              "fcp_ms": 204,
+              "dom_content_loaded_ms": 232,
+              "load_ms": 427,
+              "lcp_ms": 532,
               "cls": 0.001,
-              "transfer_bytes": 17874,
+              "transfer_bytes": 17936,
               "resource_count": 24,
-              "page_bytes": 713433
+              "page_bytes": 713950
             },
             "console_error_count": 0,
             "console_errors": []
@@ -725,21 +725,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.248,
+            "time_to_real_content_s": 0.282,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/ceny",
             "final_title": "Pricing — Firmometr | Czech Company Monitoring",
             "perf": {
-              "ttfb_ms": 46,
-              "fcp_ms": 108,
-              "dom_content_loaded_ms": 162,
-              "load_ms": 201,
-              "lcp_ms": 264,
+              "ttfb_ms": 55,
+              "fcp_ms": 132,
+              "dom_content_loaded_ms": 189,
+              "load_ms": 233,
+              "lcp_ms": 296,
               "cls": 0.001,
-              "transfer_bytes": 17429,
+              "transfer_bytes": 17438,
               "resource_count": 24,
-              "page_bytes": 18029
+              "page_bytes": 18038
             },
             "console_error_count": 0,
             "console_errors": []
@@ -760,10 +760,10 @@
           "final_url": "https://firmometr.cz/kontakt",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.081,
-          "total_s": 0.083,
+          "ttfb_s": 0.09,
+          "total_s": 0.092,
           "headers": {
-            "cf-ray": "a731bfd33c411561-PDX",
+            "cf-ray": "a739831c9a6d476b-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -798,21 +798,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.461,
+            "time_to_real_content_s": 0.454,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/kontakt",
             "final_title": "Kontakt — Firmometr",
             "perf": {
-              "ttfb_ms": 71,
-              "fcp_ms": 160,
-              "dom_content_loaded_ms": 212,
-              "load_ms": 436,
-              "lcp_ms": 160,
+              "ttfb_ms": 133,
+              "fcp_ms": 224,
+              "dom_content_loaded_ms": 267,
+              "load_ms": 430,
+              "lcp_ms": 224,
               "cls": 0.003,
-              "transfer_bytes": 15760,
+              "transfer_bytes": 15803,
               "resource_count": 24,
-              "page_bytes": 738296
+              "page_bytes": 737938
             },
             "console_error_count": 0,
             "console_errors": []
@@ -835,21 +835,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.266,
+            "time_to_real_content_s": 0.316,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/kontakt",
             "final_title": "Kontakt — Firmometr",
             "perf": {
-              "ttfb_ms": 60,
-              "fcp_ms": 112,
-              "dom_content_loaded_ms": 167,
-              "load_ms": 224,
-              "lcp_ms": 112,
+              "ttfb_ms": 68,
+              "fcp_ms": 152,
+              "dom_content_loaded_ms": 198,
+              "load_ms": 264,
+              "lcp_ms": 152,
               "cls": 0.002,
-              "transfer_bytes": 15356,
+              "transfer_bytes": 15336,
               "resource_count": 24,
-              "page_bytes": 15956
+              "page_bytes": 15936
             },
             "console_error_count": 0,
             "console_errors": []
@@ -870,10 +870,10 @@
           "final_url": "https://firmometr.cz/en/kontakt",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.119,
-          "total_s": 0.12,
+          "ttfb_s": 0.07,
+          "total_s": 0.072,
           "headers": {
-            "cf-ray": "a731bfe7f82fe5c0-PDX",
+            "cf-ray": "a73983322e973997-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -908,21 +908,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.431,
+            "time_to_real_content_s": 0.44,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/kontakt",
             "final_title": "Contact — Firmometr",
             "perf": {
-              "ttfb_ms": 62,
-              "fcp_ms": 156,
-              "dom_content_loaded_ms": 189,
-              "load_ms": 406,
-              "lcp_ms": 388,
+              "ttfb_ms": 94,
+              "fcp_ms": 204,
+              "dom_content_loaded_ms": 236,
+              "load_ms": 405,
+              "lcp_ms": 448,
               "cls": 0.002,
-              "transfer_bytes": 15655,
+              "transfer_bytes": 15616,
               "resource_count": 24,
-              "page_bytes": 736883
+              "page_bytes": 736959
             },
             "console_error_count": 0,
             "console_errors": []
@@ -945,21 +945,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.253,
+            "time_to_real_content_s": 0.268,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/kontakt",
             "final_title": "Contact — Firmometr",
             "perf": {
-              "ttfb_ms": 47,
-              "fcp_ms": 104,
-              "dom_content_loaded_ms": 157,
-              "load_ms": 210,
-              "lcp_ms": 244,
+              "ttfb_ms": 53,
+              "fcp_ms": 120,
+              "dom_content_loaded_ms": 165,
+              "load_ms": 242,
+              "lcp_ms": 300,
               "cls": 0.002,
-              "transfer_bytes": 15217,
+              "transfer_bytes": 15207,
               "resource_count": 24,
-              "page_bytes": 15817
+              "page_bytes": 15807
             },
             "console_error_count": 0,
             "console_errors": []
@@ -980,10 +980,10 @@
           "final_url": "https://firmometr.cz/obchodni-podminky",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.145,
-          "total_s": 0.146,
+          "ttfb_s": 0.136,
+          "total_s": 0.137,
           "headers": {
-            "cf-ray": "a731bffc5add7b78-PDX",
+            "cf-ray": "a73983475f02f031-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1018,21 +1018,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.356,
+            "time_to_real_content_s": 0.519,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/obchodni-podminky",
             "final_title": "Obchodní podmínky — Firmometr",
             "perf": {
-              "ttfb_ms": 99,
+              "ttfb_ms": 95,
               "fcp_ms": 184,
-              "dom_content_loaded_ms": 208,
-              "load_ms": 326,
-              "lcp_ms": 468,
+              "dom_content_loaded_ms": 220,
+              "load_ms": 492,
+              "lcp_ms": 464,
               "cls": 0.001,
-              "transfer_bytes": 16280,
+              "transfer_bytes": 16286,
               "resource_count": 22,
-              "page_bytes": 727154
+              "page_bytes": 727180
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1055,21 +1055,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.228,
+            "time_to_real_content_s": 0.264,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/obchodni-podminky",
             "final_title": "Obchodní podmínky — Firmometr",
             "perf": {
-              "ttfb_ms": 46,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 152,
-              "load_ms": 188,
-              "lcp_ms": 232,
-              "cls": 0.001,
-              "transfer_bytes": 15876,
+              "ttfb_ms": 58,
+              "fcp_ms": 120,
+              "dom_content_loaded_ms": 171,
+              "load_ms": 241,
+              "lcp_ms": 272,
+              "cls": 0,
+              "transfer_bytes": 15865,
               "resource_count": 22,
-              "page_bytes": 16476
+              "page_bytes": 16465
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1090,10 +1090,10 @@
           "final_url": "https://firmometr.cz/en/obchodni-podminky",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.143,
-          "total_s": 0.144,
+          "ttfb_s": 0.093,
+          "total_s": 0.094,
           "headers": {
-            "cf-ray": "a731c0114ce4ef67-PDX",
+            "cf-ray": "a739835cdec63045-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1128,21 +1128,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.438,
+            "time_to_real_content_s": 0.444,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/obchodni-podminky",
             "final_title": "Terms of Service — Firmometr",
             "perf": {
-              "ttfb_ms": 87,
-              "fcp_ms": 164,
-              "dom_content_loaded_ms": 196,
-              "load_ms": 414,
-              "lcp_ms": 376,
+              "ttfb_ms": 104,
+              "fcp_ms": 192,
+              "dom_content_loaded_ms": 238,
+              "load_ms": 418,
+              "lcp_ms": 476,
               "cls": 0.001,
-              "transfer_bytes": 16233,
+              "transfer_bytes": 16197,
               "resource_count": 22,
-              "page_bytes": 726261
+              "page_bytes": 726241
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1165,21 +1165,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.245,
+            "time_to_real_content_s": 0.301,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/obchodni-podminky",
             "final_title": "Terms of Service — Firmometr",
             "perf": {
-              "ttfb_ms": 41,
-              "fcp_ms": 92,
-              "dom_content_loaded_ms": 146,
-              "load_ms": 215,
-              "lcp_ms": 228,
+              "ttfb_ms": 70,
+              "fcp_ms": 128,
+              "dom_content_loaded_ms": 190,
+              "load_ms": 275,
+              "lcp_ms": 288,
               "cls": 0.001,
-              "transfer_bytes": 15745,
-              "resource_count": 22,
-              "page_bytes": 16345
+              "transfer_bytes": 15761,
+              "resource_count": 23,
+              "page_bytes": 16661
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1200,10 +1200,10 @@
           "final_url": "https://firmometr.cz/gdpr",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.115,
-          "total_s": 0.12,
+          "ttfb_s": 0.07,
+          "total_s": 0.072,
           "headers": {
-            "cf-ray": "a731c025ad017b78-PDX",
+            "cf-ray": "a7398371fa123997-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1238,21 +1238,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.407,
+            "time_to_real_content_s": 0.468,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/gdpr",
             "final_title": "Zásady ochrany osobních údajů — Firmometr",
             "perf": {
-              "ttfb_ms": 59,
-              "fcp_ms": 144,
-              "dom_content_loaded_ms": 185,
-              "load_ms": 384,
-              "lcp_ms": 144,
+              "ttfb_ms": 75,
+              "fcp_ms": 184,
+              "dom_content_loaded_ms": 244,
+              "load_ms": 442,
+              "lcp_ms": 184,
               "cls": 0.001,
-              "transfer_bytes": 16765,
+              "transfer_bytes": 16732,
               "resource_count": 22,
-              "page_bytes": 728230
+              "page_bytes": 728280
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1281,15 +1281,15 @@
             "final_url": "https://firmometr.cz/gdpr",
             "final_title": "Zásady ochrany osobních údajů — Firmometr",
             "perf": {
-              "ttfb_ms": 76,
-              "fcp_ms": 128,
-              "dom_content_loaded_ms": 187,
-              "load_ms": 222,
-              "lcp_ms": 128,
+              "ttfb_ms": 58,
+              "fcp_ms": 124,
+              "dom_content_loaded_ms": 190,
+              "load_ms": 252,
+              "lcp_ms": 124,
               "cls": 0.001,
-              "transfer_bytes": 16277,
+              "transfer_bytes": 16318,
               "resource_count": 22,
-              "page_bytes": 16877
+              "page_bytes": 16918
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1310,10 +1310,10 @@
           "final_url": "https://firmometr.cz/en/gdpr",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.147,
-          "total_s": 0.15,
+          "ttfb_s": 0.08,
+          "total_s": 0.081,
           "headers": {
-            "cf-ray": "a731c03a8d9858c2-PDX",
+            "cf-ray": "a73983871cf51011-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1348,21 +1348,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.449,
+            "time_to_real_content_s": 0.457,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/gdpr",
             "final_title": "Privacy Policy — Firmometr",
             "perf": {
-              "ttfb_ms": 74,
-              "fcp_ms": 164,
-              "dom_content_loaded_ms": 193,
+              "ttfb_ms": 97,
+              "fcp_ms": 184,
+              "dom_content_loaded_ms": 225,
               "load_ms": 423,
-              "lcp_ms": 164,
+              "lcp_ms": 184,
               "cls": 0.001,
-              "transfer_bytes": 16655,
+              "transfer_bytes": 16766,
               "resource_count": 22,
-              "page_bytes": 727266
+              "page_bytes": 727408
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1385,21 +1385,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.245,
+            "time_to_real_content_s": 0.286,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/gdpr",
             "final_title": "Privacy Policy — Firmometr",
             "perf": {
-              "ttfb_ms": 32,
-              "fcp_ms": 88,
-              "dom_content_loaded_ms": 147,
-              "load_ms": 219,
-              "lcp_ms": 88,
+              "ttfb_ms": 72,
+              "fcp_ms": 132,
+              "dom_content_loaded_ms": 200,
+              "load_ms": 241,
+              "lcp_ms": 132,
               "cls": 0.001,
-              "transfer_bytes": 16272,
+              "transfer_bytes": 16261,
               "resource_count": 22,
-              "page_bytes": 16872
+              "page_bytes": 16861
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1420,10 +1420,10 @@
           "final_url": "https://firmometr.cz/pro-uctarny",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.129,
-          "total_s": 0.131,
+          "ttfb_s": 0.093,
+          "total_s": 0.097,
           "headers": {
-            "cf-ray": "a731c04f1ca4302c-PDX",
+            "cf-ray": "a739839c6b58e619-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1458,21 +1458,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.463,
+            "time_to_real_content_s": 0.457,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/pro-uctarny",
             "final_title": "Firmometr pro účetní — kontrola dodavatele a DPH spolehlivosti",
             "perf": {
-              "ttfb_ms": 59,
-              "fcp_ms": 156,
-              "dom_content_loaded_ms": 183,
-              "load_ms": 438,
-              "lcp_ms": 420,
+              "ttfb_ms": 90,
+              "fcp_ms": 192,
+              "dom_content_loaded_ms": 237,
+              "load_ms": 429,
+              "lcp_ms": 464,
               "cls": 0.002,
-              "transfer_bytes": 17053,
+              "transfer_bytes": 17054,
               "resource_count": 25,
-              "page_bytes": 899157
+              "page_bytes": 899177
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1495,21 +1495,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.255,
+            "time_to_real_content_s": 0.306,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/pro-uctarny",
             "final_title": "Firmometr pro účetní — kontrola dodavatele a DPH spolehlivosti",
             "perf": {
-              "ttfb_ms": 44,
-              "fcp_ms": 120,
-              "dom_content_loaded_ms": 141,
-              "load_ms": 228,
-              "lcp_ms": 252,
+              "ttfb_ms": 59,
+              "fcp_ms": 148,
+              "dom_content_loaded_ms": 191,
+              "load_ms": 254,
+              "lcp_ms": 300,
               "cls": 0.002,
-              "transfer_bytes": 16626,
+              "transfer_bytes": 16635,
               "resource_count": 25,
-              "page_bytes": 17226
+              "page_bytes": 17235
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1530,10 +1530,10 @@
           "final_url": "https://firmometr.cz/en/pro-uctarny",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.068,
-          "total_s": 0.07,
+          "ttfb_s": 0.086,
+          "total_s": 0.089,
           "headers": {
-            "cf-ray": "a731c063cfaf5913-PDX",
+            "cf-ray": "a73983b1aa0791fc-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1568,21 +1568,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.446,
+            "time_to_real_content_s": 0.486,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/pro-uctarny",
             "final_title": "Firmometr for Accountants — Supplier &amp; VAT Reliability Check",
             "perf": {
-              "ttfb_ms": 68,
-              "fcp_ms": 160,
-              "dom_content_loaded_ms": 199,
-              "load_ms": 421,
-              "lcp_ms": 388,
+              "ttfb_ms": 69,
+              "fcp_ms": 188,
+              "dom_content_loaded_ms": 226,
+              "load_ms": 455,
+              "lcp_ms": 492,
               "cls": 0.006,
-              "transfer_bytes": 16751,
+              "transfer_bytes": 16743,
               "resource_count": 24,
-              "page_bytes": 868383
+              "page_bytes": 868324
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1605,21 +1605,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.265,
+            "time_to_real_content_s": 0.302,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/pro-uctarny",
             "final_title": "Firmometr for Accountants — Supplier &amp; VAT Reliability Check",
             "perf": {
-              "ttfb_ms": 47,
-              "fcp_ms": 108,
-              "dom_content_loaded_ms": 166,
-              "load_ms": 220,
-              "lcp_ms": 248,
+              "ttfb_ms": 80,
+              "fcp_ms": 160,
+              "dom_content_loaded_ms": 209,
+              "load_ms": 251,
+              "lcp_ms": 308,
               "cls": 0.006,
-              "transfer_bytes": 16298,
+              "transfer_bytes": 16301,
               "resource_count": 24,
-              "page_bytes": 16898
+              "page_bytes": 16901
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1640,10 +1640,10 @@
           "final_url": "https://firmometr.cz/pro-pravniky",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.125,
-          "total_s": 0.127,
+          "ttfb_s": 0.083,
+          "total_s": 0.086,
           "headers": {
-            "cf-ray": "a731c077cc403d1b-PDX",
+            "cf-ray": "a73983c75fd1a9d2-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1678,21 +1678,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.458,
+            "time_to_real_content_s": 0.461,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/pro-pravniky",
             "final_title": "Firmometr pro právníky — prověření protistrany před podpisem smlouvy",
             "perf": {
-              "ttfb_ms": 73,
-              "fcp_ms": 164,
-              "dom_content_loaded_ms": 194,
-              "load_ms": 433,
-              "lcp_ms": 164,
+              "ttfb_ms": 112,
+              "fcp_ms": 224,
+              "dom_content_loaded_ms": 260,
+              "load_ms": 438,
+              "lcp_ms": 224,
               "cls": 0.004,
-              "transfer_bytes": 16701,
+              "transfer_bytes": 16671,
               "resource_count": 25,
-              "page_bytes": 898875
+              "page_bytes": 898852
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1715,21 +1715,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.255,
+            "time_to_real_content_s": 0.327,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/pro-pravniky",
             "final_title": "Firmometr pro právníky — prověření protistrany před podpisem smlouvy",
             "perf": {
-              "ttfb_ms": 32,
-              "fcp_ms": 104,
-              "dom_content_loaded_ms": 158,
-              "load_ms": 212,
-              "lcp_ms": 104,
+              "ttfb_ms": 76,
+              "fcp_ms": 156,
+              "dom_content_loaded_ms": 215,
+              "load_ms": 300,
+              "lcp_ms": 156,
               "cls": 0.004,
-              "transfer_bytes": 16288,
+              "transfer_bytes": 16263,
               "resource_count": 25,
-              "page_bytes": 16888
+              "page_bytes": 16863
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1750,10 +1750,10 @@
           "final_url": "https://firmometr.cz/en/pro-pravniky",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.13,
-          "total_s": 0.133,
+          "ttfb_s": 0.112,
+          "total_s": 0.113,
           "headers": {
-            "cf-ray": "a731c08c8c70fefe-PDX",
+            "cf-ray": "a73983dd2ad31ffe-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1794,15 +1794,15 @@
             "final_url": "https://firmometr.cz/en/pro-pravniky",
             "final_title": "Firmometr for Lawyers — Counterparty Check Before Signing",
             "perf": {
-              "ttfb_ms": 77,
-              "fcp_ms": 172,
-              "dom_content_loaded_ms": 200,
-              "load_ms": 423,
-              "lcp_ms": 172,
+              "ttfb_ms": 88,
+              "fcp_ms": 216,
+              "dom_content_loaded_ms": 246,
+              "load_ms": 417,
+              "lcp_ms": 216,
               "cls": 0.033,
-              "transfer_bytes": 16449,
+              "transfer_bytes": 16455,
               "resource_count": 24,
-              "page_bytes": 868139
+              "page_bytes": 868094
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1825,21 +1825,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.269,
+            "time_to_real_content_s": 0.258,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/pro-pravniky",
             "final_title": "Firmometr for Lawyers — Counterparty Check Before Signing",
             "perf": {
-              "ttfb_ms": 60,
-              "fcp_ms": 120,
-              "dom_content_loaded_ms": 172,
-              "load_ms": 226,
-              "lcp_ms": 120,
+              "ttfb_ms": 39,
+              "fcp_ms": 116,
+              "dom_content_loaded_ms": 158,
+              "load_ms": 231,
+              "lcp_ms": 144,
               "cls": 0.033,
-              "transfer_bytes": 16035,
+              "transfer_bytes": 16058,
               "resource_count": 24,
-              "page_bytes": 16635
+              "page_bytes": 16658
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1860,10 +1860,10 @@
           "final_url": "https://firmometr.cz/pro-hr",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.128,
-          "total_s": 0.131,
+          "ttfb_s": 0.091,
+          "total_s": 0.093,
           "headers": {
-            "cf-ray": "a731c0a178c5b1c2-PDX",
+            "cf-ray": "a73983f26805d6a3-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -1898,21 +1898,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.5,
+            "time_to_real_content_s": 0.451,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/pro-hr",
             "final_title": "Firmometr pro HR — ověření zaměstnavatele před nástupem",
             "perf": {
-              "ttfb_ms": 79,
-              "fcp_ms": 168,
-              "dom_content_loaded_ms": 196,
-              "load_ms": 475,
-              "lcp_ms": 388,
-              "cls": 0.001,
-              "transfer_bytes": 16579,
+              "ttfb_ms": 81,
+              "fcp_ms": 196,
+              "dom_content_loaded_ms": 278,
+              "load_ms": 421,
+              "lcp_ms": 524,
+              "cls": 0.002,
+              "transfer_bytes": 16633,
               "resource_count": 25,
-              "page_bytes": 898753
+              "page_bytes": 898756
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1935,21 +1935,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.252,
+            "time_to_real_content_s": 0.315,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/pro-hr",
             "final_title": "Firmometr pro HR — ověření zaměstnavatele před nástupem",
             "perf": {
-              "ttfb_ms": 34,
-              "fcp_ms": 92,
-              "dom_content_loaded_ms": 147,
-              "load_ms": 204,
-              "lcp_ms": 232,
+              "ttfb_ms": 61,
+              "fcp_ms": 152,
+              "dom_content_loaded_ms": 198,
+              "load_ms": 267,
+              "lcp_ms": 316,
               "cls": 0.002,
-              "transfer_bytes": 16161,
-              "resource_count": 25,
-              "page_bytes": 16761
+              "transfer_bytes": 16192,
+              "resource_count": 26,
+              "page_bytes": 17092
             },
             "console_error_count": 0,
             "console_errors": []
@@ -1970,10 +1970,10 @@
           "final_url": "https://firmometr.cz/en/pro-hr",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.131,
-          "total_s": 0.223,
+          "ttfb_s": 0.109,
+          "total_s": 0.113,
           "headers": {
-            "cf-ray": "a731c0b629889314-PDX",
+            "cf-ray": "a739840809b92096-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2008,21 +2008,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.327,
+            "time_to_real_content_s": 0.382,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/pro-hr",
             "final_title": "Firmometr for HR — Verify Your Employer Before Starting",
             "perf": {
-              "ttfb_ms": 51,
-              "fcp_ms": 148,
-              "dom_content_loaded_ms": 171,
-              "load_ms": 298,
-              "lcp_ms": 360,
+              "ttfb_ms": 68,
+              "fcp_ms": 180,
+              "dom_content_loaded_ms": 215,
+              "load_ms": 349,
+              "lcp_ms": 472,
               "cls": 0.002,
-              "transfer_bytes": 16362,
+              "transfer_bytes": 16336,
               "resource_count": 24,
-              "page_bytes": 868052
+              "page_bytes": 867917
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2045,21 +2045,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.242,
+            "time_to_real_content_s": 0.296,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/pro-hr",
             "final_title": "Firmometr for HR — Verify Your Employer Before Starting",
             "perf": {
-              "ttfb_ms": 33,
-              "fcp_ms": 92,
-              "dom_content_loaded_ms": 142,
-              "load_ms": 216,
-              "lcp_ms": 220,
+              "ttfb_ms": 68,
+              "fcp_ms": 148,
+              "dom_content_loaded_ms": 187,
+              "load_ms": 263,
+              "lcp_ms": 312,
               "cls": 0.002,
-              "transfer_bytes": 15916,
+              "transfer_bytes": 15901,
               "resource_count": 24,
-              "page_bytes": 16516
+              "page_bytes": 16501
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2080,10 +2080,10 @@
           "final_url": "https://firmometr.cz/monitoring-firem",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.123,
-          "total_s": 0.125,
+          "ttfb_s": 0.095,
+          "total_s": 0.098,
           "headers": {
-            "cf-ray": "a731c0cba96a4518-PDX",
+            "cf-ray": "a739841d89f8d6a3-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2118,21 +2118,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.435,
+            "time_to_real_content_s": 0.455,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/monitoring-firem",
             "final_title": "Sledování změn ve firmě — automatické upozornění na insolvenci a DPH",
             "perf": {
-              "ttfb_ms": 60,
-              "fcp_ms": 148,
-              "dom_content_loaded_ms": 191,
-              "load_ms": 410,
-              "lcp_ms": 388,
+              "ttfb_ms": 86,
+              "fcp_ms": 208,
+              "dom_content_loaded_ms": 263,
+              "load_ms": 431,
+              "lcp_ms": 564,
               "cls": 0.002,
-              "transfer_bytes": 16660,
+              "transfer_bytes": 16649,
               "resource_count": 25,
-              "page_bytes": 898892
+              "page_bytes": 898772
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2155,21 +2155,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.265,
+            "time_to_real_content_s": 0.316,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/monitoring-firem",
             "final_title": "Sledování změn ve firmě — automatické upozornění na insolvenci a DPH",
             "perf": {
-              "ttfb_ms": 50,
-              "fcp_ms": 112,
-              "dom_content_loaded_ms": 164,
-              "load_ms": 236,
-              "lcp_ms": 248,
+              "ttfb_ms": 57,
+              "fcp_ms": 148,
+              "dom_content_loaded_ms": 201,
+              "load_ms": 264,
+              "lcp_ms": 312,
               "cls": 0.002,
-              "transfer_bytes": 16259,
+              "transfer_bytes": 16169,
               "resource_count": 25,
-              "page_bytes": 16859
+              "page_bytes": 16769
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2190,10 +2190,10 @@
           "final_url": "https://firmometr.cz/en/monitoring-firem",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.142,
-          "total_s": 0.145,
+          "ttfb_s": 0.154,
+          "total_s": 0.159,
           "headers": {
-            "cf-ray": "a731c0e00f788736-PDX",
+            "cf-ray": "a73984338c8cc5b6-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2228,21 +2228,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.548,
+            "time_to_real_content_s": 0.416,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/monitoring-firem",
             "final_title": "Company Monitoring — Automatic Insolvency &amp; VAT Alerts",
             "perf": {
-              "ttfb_ms": 70,
-              "fcp_ms": 160,
-              "dom_content_loaded_ms": 191,
-              "load_ms": 522,
-              "lcp_ms": 160,
-              "cls": 0.001,
-              "transfer_bytes": 16346,
-              "resource_count": 25,
-              "page_bytes": 868336
+              "ttfb_ms": 108,
+              "fcp_ms": 208,
+              "dom_content_loaded_ms": 242,
+              "load_ms": 386,
+              "lcp_ms": 208,
+              "cls": 0.002,
+              "transfer_bytes": 16399,
+              "resource_count": 23,
+              "page_bytes": 539249
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2265,21 +2265,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.239,
+            "time_to_real_content_s": 0.33,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/monitoring-firem",
             "final_title": "Company Monitoring — Automatic Insolvency &amp; VAT Alerts",
             "perf": {
-              "ttfb_ms": 32,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 140,
-              "load_ms": 179,
-              "lcp_ms": 96,
+              "ttfb_ms": 99,
+              "fcp_ms": 180,
+              "dom_content_loaded_ms": 207,
+              "load_ms": 295,
+              "lcp_ms": 180,
               "cls": 0.002,
-              "transfer_bytes": 15935,
-              "resource_count": 24,
-              "page_bytes": 16535
+              "transfer_bytes": 15957,
+              "resource_count": 23,
+              "page_bytes": 16557
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2300,10 +2300,10 @@
           "final_url": "https://firmometr.cz/due-diligence",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.149,
-          "total_s": 0.151,
+          "ttfb_s": 0.096,
+          "total_s": 0.098,
           "headers": {
-            "cf-ray": "a731c0f52b3e31df-PDX",
+            "cf-ray": "a73984497f1ae619-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2338,21 +2338,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.503,
+            "time_to_real_content_s": 0.454,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/due-diligence",
             "final_title": "Due diligence české firmy — ověření před akvizicí nebo investicí",
             "perf": {
-              "ttfb_ms": 91,
+              "ttfb_ms": 48,
               "fcp_ms": 168,
-              "dom_content_loaded_ms": 201,
-              "load_ms": 478,
+              "dom_content_loaded_ms": 204,
+              "load_ms": 428,
               "lcp_ms": 168,
-              "cls": 0.024,
-              "transfer_bytes": 16709,
-              "resource_count": 25,
-              "page_bytes": 898883
+              "cls": 0.032,
+              "transfer_bytes": 16727,
+              "resource_count": 26,
+              "page_bytes": 899604
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2375,21 +2375,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.254,
+            "time_to_real_content_s": 0.314,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/due-diligence",
             "final_title": "Due diligence české firmy — ověření před akvizicí nebo investicí",
             "perf": {
-              "ttfb_ms": 37,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 142,
-              "load_ms": 228,
-              "lcp_ms": 96,
+              "ttfb_ms": 82,
+              "fcp_ms": 164,
+              "dom_content_loaded_ms": 215,
+              "load_ms": 258,
+              "lcp_ms": 188,
               "cls": 0.032,
-              "transfer_bytes": 16293,
+              "transfer_bytes": 16271,
               "resource_count": 25,
-              "page_bytes": 16893
+              "page_bytes": 16871
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2410,10 +2410,10 @@
           "final_url": "https://firmometr.cz/en/due-diligence",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.065,
-          "total_s": 0.067,
+          "ttfb_s": 0.071,
+          "total_s": 0.073,
           "headers": {
-            "cf-ray": "a731c10a1e71c8da-PDX",
+            "cf-ray": "a739845f182fa9d2-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2448,21 +2448,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.426,
+            "time_to_real_content_s": 0.465,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/due-diligence",
             "final_title": "Czech Company Due Diligence — Pre-Acquisition Verification",
             "perf": {
-              "ttfb_ms": 72,
-              "fcp_ms": 168,
-              "dom_content_loaded_ms": 189,
-              "load_ms": 401,
-              "lcp_ms": 168,
+              "ttfb_ms": 101,
+              "fcp_ms": 204,
+              "dom_content_loaded_ms": 240,
+              "load_ms": 436,
+              "lcp_ms": 204,
               "cls": 0.002,
-              "transfer_bytes": 16450,
+              "transfer_bytes": 16488,
               "resource_count": 24,
-              "page_bytes": 868082
+              "page_bytes": 868069
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2485,21 +2485,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.249,
+            "time_to_real_content_s": 0.313,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/due-diligence",
             "final_title": "Czech Company Due Diligence — Pre-Acquisition Verification",
             "perf": {
-              "ttfb_ms": 35,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 149,
-              "load_ms": 220,
-              "lcp_ms": 96,
+              "ttfb_ms": 59,
+              "fcp_ms": 148,
+              "dom_content_loaded_ms": 195,
+              "load_ms": 262,
+              "lcp_ms": 148,
               "cls": 0.002,
-              "transfer_bytes": 15946,
+              "transfer_bytes": 15982,
               "resource_count": 24,
-              "page_bytes": 16546
+              "page_bytes": 16582
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2520,10 +2520,10 @@
           "final_url": "https://firmometr.cz/kontrola-firmy-zdarma",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.132,
-          "total_s": 0.134,
+          "ttfb_s": 0.07,
+          "total_s": 0.075,
           "headers": {
-            "cf-ray": "a731c11df89db84b-PDX",
+            "cf-ray": "a7398474bea09a22-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2558,21 +2558,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.708,
+            "time_to_real_content_s": 0.425,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/kontrola-firmy-zdarma",
             "final_title": "Prověření firmy zdarma dle IČO — ARES, ISIR, DPH | Firmometr",
             "perf": {
-              "ttfb_ms": 71,
+              "ttfb_ms": 51,
               "fcp_ms": 160,
-              "dom_content_loaded_ms": 182,
-              "load_ms": 683,
-              "lcp_ms": 380,
+              "dom_content_loaded_ms": 198,
+              "load_ms": 399,
+              "lcp_ms": 512,
               "cls": 0.008,
-              "transfer_bytes": 17255,
+              "transfer_bytes": 17337,
               "resource_count": 24,
-              "page_bytes": 739370
+              "page_bytes": 739513
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2595,21 +2595,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.269,
+            "time_to_real_content_s": 0.387,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/kontrola-firmy-zdarma",
             "final_title": "Prověření firmy zdarma dle IČO — ARES, ISIR, DPH | Firmometr",
             "perf": {
-              "ttfb_ms": 52,
-              "fcp_ms": 112,
-              "dom_content_loaded_ms": 154,
-              "load_ms": 243,
-              "lcp_ms": 252,
+              "ttfb_ms": 129,
+              "fcp_ms": 216,
+              "dom_content_loaded_ms": 268,
+              "load_ms": 332,
+              "lcp_ms": 372,
               "cls": 0.008,
-              "transfer_bytes": 16846,
+              "transfer_bytes": 16822,
               "resource_count": 24,
-              "page_bytes": 17446
+              "page_bytes": 17422
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2630,10 +2630,10 @@
           "final_url": "https://firmometr.cz/en/free-company-check",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.07,
-          "total_s": 0.072,
+          "ttfb_s": 0.079,
+          "total_s": 0.082,
           "headers": {
-            "cf-ray": "a731c1341f57c153-PDX",
+            "cf-ray": "a739848abfb2d42d-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2668,21 +2668,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.418,
+            "time_to_real_content_s": 0.501,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/free-company-check",
             "final_title": "Free Czech Company Check by ID — ARES, ISIR, VAT | Firmometr",
             "perf": {
-              "ttfb_ms": 56,
-              "fcp_ms": 152,
-              "dom_content_loaded_ms": 167,
-              "load_ms": 392,
-              "lcp_ms": 152,
+              "ttfb_ms": 121,
+              "fcp_ms": 212,
+              "dom_content_loaded_ms": 243,
+              "load_ms": 470,
+              "lcp_ms": 212,
               "cls": 0.008,
-              "transfer_bytes": 17073,
+              "transfer_bytes": 17069,
               "resource_count": 23,
-              "page_bytes": 708708
+              "page_bytes": 708703
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2705,21 +2705,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.244,
+            "time_to_real_content_s": 0.285,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/free-company-check",
             "final_title": "Free Czech Company Check by ID — ARES, ISIR, VAT | Firmometr",
             "perf": {
-              "ttfb_ms": 32,
-              "fcp_ms": 88,
-              "dom_content_loaded_ms": 139,
-              "load_ms": 194,
-              "lcp_ms": 88,
+              "ttfb_ms": 67,
+              "fcp_ms": 148,
+              "dom_content_loaded_ms": 191,
+              "load_ms": 258,
+              "lcp_ms": 148,
               "cls": 0.008,
-              "transfer_bytes": 16590,
+              "transfer_bytes": 16625,
               "resource_count": 23,
-              "page_bytes": 17190
+              "page_bytes": 17225
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2740,10 +2740,10 @@
           "final_url": "https://firmometr.cz/blog",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.123,
-          "total_s": 0.125,
+          "ttfb_s": 0.08,
+          "total_s": 0.082,
           "headers": {
-            "cf-ray": "a731c147fc8c0024-PDX",
+            "cf-ray": "a73984a03e2b7be0-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2778,21 +2778,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.335,
+            "time_to_real_content_s": 0.451,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog",
             "final_title": "Blog — Firmometr | Prověřování českých firem",
             "perf": {
-              "ttfb_ms": 76,
-              "fcp_ms": 168,
-              "dom_content_loaded_ms": 194,
-              "load_ms": 307,
-              "lcp_ms": 420,
+              "ttfb_ms": 90,
+              "fcp_ms": 196,
+              "dom_content_loaded_ms": 253,
+              "load_ms": 428,
+              "lcp_ms": 544,
               "cls": 0.003,
-              "transfer_bytes": 16165,
-              "resource_count": 23,
-              "page_bytes": 432397
+              "transfer_bytes": 16162,
+              "resource_count": 24,
+              "page_bytes": 761460
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2815,21 +2815,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.238,
+            "time_to_real_content_s": 0.297,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog",
             "final_title": "Blog — Firmometr | Prověřování českých firem",
             "perf": {
-              "ttfb_ms": 49,
-              "fcp_ms": 100,
-              "dom_content_loaded_ms": 146,
-              "load_ms": 213,
-              "lcp_ms": 252,
+              "ttfb_ms": 56,
+              "fcp_ms": 120,
+              "dom_content_loaded_ms": 177,
+              "load_ms": 237,
+              "lcp_ms": 276,
               "cls": 0.003,
-              "transfer_bytes": 15775,
-              "resource_count": 23,
-              "page_bytes": 16375
+              "transfer_bytes": 15748,
+              "resource_count": 24,
+              "page_bytes": 16348
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2850,10 +2850,10 @@
           "final_url": "https://firmometr.cz/en/blog",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.145,
-          "total_s": 0.147,
+          "ttfb_s": 0.065,
+          "total_s": 0.067,
           "headers": {
-            "cf-ray": "a731c15c9e8d3e6d-PDX",
+            "cf-ray": "a73984b5ca00d6a3-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2888,21 +2888,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.469,
+            "time_to_real_content_s": 0.483,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog",
             "final_title": "Blog — Firmometr | Czech Company Verification",
             "perf": {
-              "ttfb_ms": 61,
-              "fcp_ms": 152,
-              "dom_content_loaded_ms": 175,
-              "load_ms": 443,
-              "lcp_ms": 360,
+              "ttfb_ms": 98,
+              "fcp_ms": 192,
+              "dom_content_loaded_ms": 236,
+              "load_ms": 426,
+              "lcp_ms": 472,
               "cls": 0.002,
-              "transfer_bytes": 16035,
+              "transfer_bytes": 16099,
               "resource_count": 23,
-              "page_bytes": 730515
+              "page_bytes": 730463
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2925,21 +2925,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.266,
+            "time_to_real_content_s": 0.308,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog",
             "final_title": "Blog — Firmometr | Czech Company Verification",
             "perf": {
-              "ttfb_ms": 54,
-              "fcp_ms": 104,
-              "dom_content_loaded_ms": 160,
-              "load_ms": 215,
-              "lcp_ms": 248,
+              "ttfb_ms": 60,
+              "fcp_ms": 120,
+              "dom_content_loaded_ms": 185,
+              "load_ms": 246,
+              "lcp_ms": 292,
               "cls": 0.002,
-              "transfer_bytes": 15597,
+              "transfer_bytes": 15605,
               "resource_count": 23,
-              "page_bytes": 16197
+              "page_bytes": 16205
             },
             "console_error_count": 0,
             "console_errors": []
@@ -2960,10 +2960,10 @@
           "final_url": "https://firmometr.cz/blog/jak-proverit-firmu-pred-spolupraci",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.116,
-          "total_s": 0.119,
+          "ttfb_s": 0.095,
+          "total_s": 0.098,
           "headers": {
-            "cf-ray": "a731c17158fc1319-PDX",
+            "cf-ray": "a73984cafa1305e0-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -2998,21 +2998,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.474,
+            "time_to_real_content_s": 0.493,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/jak-proverit-firmu-pred-spolupraci",
             "final_title": "Jak prověřit firmu před spoluprací (průvodce 2026) — Firmometr",
             "perf": {
-              "ttfb_ms": 85,
-              "fcp_ms": 176,
-              "dom_content_loaded_ms": 205,
-              "load_ms": 445,
-              "lcp_ms": 452,
+              "ttfb_ms": 106,
+              "fcp_ms": 208,
+              "dom_content_loaded_ms": 240,
+              "load_ms": 440,
+              "lcp_ms": 484,
               "cls": 0.001,
-              "transfer_bytes": 18452,
+              "transfer_bytes": 18582,
               "resource_count": 24,
-              "page_bytes": 763711
+              "page_bytes": 763848
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3035,21 +3035,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.226,
+            "time_to_real_content_s": 0.268,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/jak-proverit-firmu-pred-spolupraci",
             "final_title": "Jak prověřit firmu před spoluprací (průvodce 2026) — Firmometr",
             "perf": {
-              "ttfb_ms": 38,
-              "fcp_ms": 92,
-              "dom_content_loaded_ms": 145,
-              "load_ms": 187,
-              "lcp_ms": 244,
+              "ttfb_ms": 48,
+              "fcp_ms": 128,
+              "dom_content_loaded_ms": 178,
+              "load_ms": 243,
+              "lcp_ms": 296,
               "cls": 0.001,
-              "transfer_bytes": 18073,
+              "transfer_bytes": 18048,
               "resource_count": 24,
-              "page_bytes": 18673
+              "page_bytes": 18648
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3070,10 +3070,10 @@
           "final_url": "https://firmometr.cz/en/blog/jak-proverit-firmu-pred-spolupraci",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.154,
-          "total_s": 0.158,
+          "ttfb_s": 0.081,
+          "total_s": 0.084,
           "headers": {
-            "cf-ray": "a731c18658ac5ef5-PDX",
+            "cf-ray": "a73984e06d7f9951-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3108,21 +3108,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.505,
+            "time_to_real_content_s": 0.438,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/jak-proverit-firmu-pred-spolupraci",
             "final_title": "How to Check a Company Before Working Together (2026 Guide) — Firmometr",
             "perf": {
-              "ttfb_ms": 64,
-              "fcp_ms": 160,
-              "dom_content_loaded_ms": 184,
-              "load_ms": 479,
-              "lcp_ms": 396,
+              "ttfb_ms": 70,
+              "fcp_ms": 176,
+              "dom_content_loaded_ms": 212,
+              "load_ms": 414,
+              "lcp_ms": 472,
               "cls": 0.001,
-              "transfer_bytes": 17933,
+              "transfer_bytes": 17990,
               "resource_count": 24,
-              "page_bytes": 762404
+              "page_bytes": 762348
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3145,21 +3145,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.232,
+            "time_to_real_content_s": 0.296,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/jak-proverit-firmu-pred-spolupraci",
             "final_title": "How to Check a Company Before Working Together (2026 Guide) — Firmometr",
             "perf": {
-              "ttfb_ms": 36,
-              "fcp_ms": 88,
-              "dom_content_loaded_ms": 143,
-              "load_ms": 181,
-              "lcp_ms": 244,
+              "ttfb_ms": 57,
+              "fcp_ms": 120,
+              "dom_content_loaded_ms": 181,
+              "load_ms": 242,
+              "lcp_ms": 284,
               "cls": 0.001,
-              "transfer_bytes": 17529,
+              "transfer_bytes": 17494,
               "resource_count": 24,
-              "page_bytes": 18129
+              "page_bytes": 18094
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3180,10 +3180,10 @@
           "final_url": "https://firmometr.cz/blog/jak-cist-insolvencni-rejstrik",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.132,
-          "total_s": 0.134,
+          "ttfb_s": 0.125,
+          "total_s": 0.127,
           "headers": {
-            "cf-ray": "a731c19b6b5211c8-PDX",
+            "cf-ray": "a73984f5986705e0-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3218,21 +3218,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.502,
+            "time_to_real_content_s": 0.44,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/jak-cist-insolvencni-rejstrik",
             "final_title": "Jak číst insolvenční rejstřík (průvodce ISIR 2026) — Firmometr",
             "perf": {
-              "ttfb_ms": 76,
-              "fcp_ms": 160,
-              "dom_content_loaded_ms": 192,
-              "load_ms": 476,
-              "lcp_ms": 368,
+              "ttfb_ms": 89,
+              "fcp_ms": 196,
+              "dom_content_loaded_ms": 231,
+              "load_ms": 411,
+              "lcp_ms": 460,
               "cls": 0.014,
-              "transfer_bytes": 17572,
+              "transfer_bytes": 17518,
               "resource_count": 24,
-              "page_bytes": 762835
+              "page_bytes": 762726
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3255,21 +3255,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.259,
+            "time_to_real_content_s": 0.274,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/jak-cist-insolvencni-rejstrik",
             "final_title": "Jak číst insolvenční rejstřík (průvodce ISIR 2026) — Firmometr",
             "perf": {
-              "ttfb_ms": 34,
-              "fcp_ms": 88,
-              "dom_content_loaded_ms": 150,
-              "load_ms": 205,
-              "lcp_ms": 240,
+              "ttfb_ms": 55,
+              "fcp_ms": 120,
+              "dom_content_loaded_ms": 182,
+              "load_ms": 225,
+              "lcp_ms": 296,
               "cls": 0.014,
-              "transfer_bytes": 17085,
+              "transfer_bytes": 17112,
               "resource_count": 24,
-              "page_bytes": 17685
+              "page_bytes": 17712
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3290,10 +3290,10 @@
           "final_url": "https://firmometr.cz/en/blog/jak-cist-insolvencni-rejstrik",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.131,
-          "total_s": 0.133,
+          "ttfb_s": 0.071,
+          "total_s": 0.074,
           "headers": {
-            "cf-ray": "a731c1b04ed3ff07-PDX",
+            "cf-ray": "a739850b1ff58e18-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3328,21 +3328,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.423,
+            "time_to_real_content_s": 0.415,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/jak-cist-insolvencni-rejstrik",
             "final_title": "How to Read the Czech Insolvency Register (ISIR Guide 2026) — Firmometr",
             "perf": {
-              "ttfb_ms": 56,
-              "fcp_ms": 148,
-              "dom_content_loaded_ms": 169,
-              "load_ms": 397,
-              "lcp_ms": 380,
+              "ttfb_ms": 76,
+              "fcp_ms": 164,
+              "dom_content_loaded_ms": 228,
+              "load_ms": 391,
+              "lcp_ms": 484,
               "cls": 0.001,
-              "transfer_bytes": 17083,
+              "transfer_bytes": 17145,
               "resource_count": 24,
-              "page_bytes": 761496
+              "page_bytes": 761503
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3371,15 +3371,15 @@
             "final_url": "https://firmometr.cz/en/blog/jak-cist-insolvencni-rejstrik",
             "final_title": "How to Read the Czech Insolvency Register (ISIR Guide 2026) — Firmometr",
             "perf": {
-              "ttfb_ms": 46,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 142,
-              "load_ms": 238,
-              "lcp_ms": 240,
+              "ttfb_ms": 54,
+              "fcp_ms": 116,
+              "dom_content_loaded_ms": 165,
+              "load_ms": 236,
+              "lcp_ms": 280,
               "cls": 0.001,
-              "transfer_bytes": 16670,
+              "transfer_bytes": 16699,
               "resource_count": 24,
-              "page_bytes": 17270
+              "page_bytes": 17299
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3400,10 +3400,10 @@
           "final_url": "https://firmometr.cz/blog/nespolehlivy-platce-dph",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.15,
-          "total_s": 0.152,
+          "ttfb_s": 0.079,
+          "total_s": 0.081,
           "headers": {
-            "cf-ray": "a731c1c4a929ef34-PDX",
+            "cf-ray": "a73985204bfc0dd9-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3438,21 +3438,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.409,
+            "time_to_real_content_s": 0.465,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/nespolehlivy-platce-dph",
             "final_title": "Nespolehlivý plátce DPH — co to znamená a jak se chránit — Firmometr",
             "perf": {
-              "ttfb_ms": 59,
-              "fcp_ms": 152,
-              "dom_content_loaded_ms": 175,
-              "load_ms": 383,
-              "lcp_ms": 424,
+              "ttfb_ms": 144,
+              "fcp_ms": 232,
+              "dom_content_loaded_ms": 272,
+              "load_ms": 441,
+              "lcp_ms": 516,
               "cls": 0,
-              "transfer_bytes": 17458,
+              "transfer_bytes": 17443,
               "resource_count": 24,
-              "page_bytes": 762721
+              "page_bytes": 763047
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3475,21 +3475,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.262,
+            "time_to_real_content_s": 0.265,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/nespolehlivy-platce-dph",
             "final_title": "Nespolehlivý plátce DPH — co to znamená a jak se chránit — Firmometr",
             "perf": {
-              "ttfb_ms": 35,
-              "fcp_ms": 112,
-              "dom_content_loaded_ms": 135,
-              "load_ms": 238,
-              "lcp_ms": 244,
+              "ttfb_ms": 51,
+              "fcp_ms": 136,
+              "dom_content_loaded_ms": 158,
+              "load_ms": 240,
+              "lcp_ms": 284,
               "cls": 0,
-              "transfer_bytes": 16943,
+              "transfer_bytes": 16955,
               "resource_count": 24,
-              "page_bytes": 17543
+              "page_bytes": 17555
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3510,10 +3510,10 @@
           "final_url": "https://firmometr.cz/en/blog/nespolehlivy-platce-dph",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.13,
-          "total_s": 0.132,
+          "ttfb_s": 0.135,
+          "total_s": 0.139,
           "headers": {
-            "cf-ray": "a731c1d96daf31df-PDX",
+            "cf-ray": "a7398535b9ecc5b6-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3548,21 +3548,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.53,
+            "time_to_real_content_s": 0.425,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/nespolehlivy-platce-dph",
             "final_title": "Unreliable VAT Payer — What It Means and How to Protect Yourself — Firmometr",
             "perf": {
-              "ttfb_ms": 84,
-              "fcp_ms": 164,
-              "dom_content_loaded_ms": 199,
-              "load_ms": 504,
-              "lcp_ms": 384,
+              "ttfb_ms": 89,
+              "fcp_ms": 188,
+              "dom_content_loaded_ms": 234,
+              "load_ms": 392,
+              "lcp_ms": 448,
               "cls": 0,
-              "transfer_bytes": 17135,
+              "transfer_bytes": 17107,
               "resource_count": 24,
-              "page_bytes": 761548
+              "page_bytes": 761465
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3585,21 +3585,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.25,
+            "time_to_real_content_s": 0.318,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/nespolehlivy-platce-dph",
             "final_title": "Unreliable VAT Payer — What It Means and How to Protect Yourself — Firmometr",
             "perf": {
-              "ttfb_ms": 33,
-              "fcp_ms": 84,
-              "dom_content_loaded_ms": 140,
-              "load_ms": 195,
-              "lcp_ms": 232,
+              "ttfb_ms": 74,
+              "fcp_ms": 132,
+              "dom_content_loaded_ms": 199,
+              "load_ms": 262,
+              "lcp_ms": 304,
               "cls": 0,
-              "transfer_bytes": 16665,
+              "transfer_bytes": 16601,
               "resource_count": 24,
-              "page_bytes": 17265
+              "page_bytes": 17201
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3620,10 +3620,10 @@
           "final_url": "https://firmometr.cz/blog/ares-jak-vyhledat-firmu",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.062,
-          "total_s": 0.065,
+          "ttfb_s": 0.073,
+          "total_s": 0.075,
           "headers": {
-            "cf-ray": "a731c1ee6bab4b01-PDX",
+            "cf-ray": "a739854b4fa18e18-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3658,21 +3658,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.448,
+            "time_to_real_content_s": 0.482,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/ares-jak-vyhledat-firmu",
             "final_title": "ARES vyhledávání firmy — co všechno zjistíte — Firmometr",
             "perf": {
-              "ttfb_ms": 60,
-              "fcp_ms": 148,
-              "dom_content_loaded_ms": 180,
-              "load_ms": 423,
-              "lcp_ms": 380,
+              "ttfb_ms": 88,
+              "fcp_ms": 184,
+              "dom_content_loaded_ms": 222,
+              "load_ms": 429,
+              "lcp_ms": 480,
               "cls": 0.001,
-              "transfer_bytes": 17434,
+              "transfer_bytes": 17427,
               "resource_count": 24,
-              "page_bytes": 762693
+              "page_bytes": 762635
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3701,15 +3701,15 @@
             "final_url": "https://firmometr.cz/blog/ares-jak-vyhledat-firmu",
             "final_title": "ARES vyhledávání firmy — co všechno zjistíte — Firmometr",
             "perf": {
-              "ttfb_ms": 42,
-              "fcp_ms": 96,
-              "dom_content_loaded_ms": 144,
-              "load_ms": 240,
-              "lcp_ms": 240,
+              "ttfb_ms": 51,
+              "fcp_ms": 116,
+              "dom_content_loaded_ms": 165,
+              "load_ms": 239,
+              "lcp_ms": 280,
               "cls": 0.001,
-              "transfer_bytes": 17047,
+              "transfer_bytes": 17044,
               "resource_count": 24,
-              "page_bytes": 17647
+              "page_bytes": 17644
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3730,10 +3730,10 @@
           "final_url": "https://firmometr.cz/en/blog/ares-jak-vyhledat-firmu",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.119,
-          "total_s": 0.121,
+          "ttfb_s": 0.115,
+          "total_s": 0.119,
           "headers": {
-            "cf-ray": "a731c2026959a11a-PDX",
+            "cf-ray": "a73985606a1dc5b6-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3768,21 +3768,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.454,
+            "time_to_real_content_s": 0.446,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/ares-jak-vyhledat-firmu",
             "final_title": "ARES Company Search — What the Czech Register Reveals — Firmometr",
             "perf": {
-              "ttfb_ms": 55,
-              "fcp_ms": 148,
-              "dom_content_loaded_ms": 186,
-              "load_ms": 428,
-              "lcp_ms": 380,
+              "ttfb_ms": 63,
+              "fcp_ms": 164,
+              "dom_content_loaded_ms": 206,
+              "load_ms": 418,
+              "lcp_ms": 460,
               "cls": 0.004,
-              "transfer_bytes": 17180,
+              "transfer_bytes": 17194,
               "resource_count": 24,
-              "page_bytes": 761593
+              "page_bytes": 761552
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3805,21 +3805,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.249,
+            "time_to_real_content_s": 0.303,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/ares-jak-vyhledat-firmu",
             "final_title": "ARES Company Search — What the Czech Register Reveals — Firmometr",
             "perf": {
-              "ttfb_ms": 36,
-              "fcp_ms": 92,
-              "dom_content_loaded_ms": 143,
-              "load_ms": 199,
-              "lcp_ms": 232,
+              "ttfb_ms": 74,
+              "fcp_ms": 136,
+              "dom_content_loaded_ms": 201,
+              "load_ms": 246,
+              "lcp_ms": 324,
               "cls": 0.004,
-              "transfer_bytes": 16737,
+              "transfer_bytes": 16703,
               "resource_count": 24,
-              "page_bytes": 17337
+              "page_bytes": 17303
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3840,10 +3840,10 @@
           "final_url": "https://firmometr.cz/blog/monitoring-firem-sledovani-zmen",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.133,
-          "total_s": 0.135,
+          "ttfb_s": 0.092,
+          "total_s": 0.095,
           "headers": {
-            "cf-ray": "a731c216ea659b30-PDX",
+            "cf-ray": "a73985761b258e18-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3878,21 +3878,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.423,
+            "time_to_real_content_s": 0.482,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/monitoring-firem-sledovani-zmen",
             "final_title": "Monitoring firem: jak sledovat změny u obchodních partnerů — Firmometr",
             "perf": {
-              "ttfb_ms": 61,
-              "fcp_ms": 156,
-              "dom_content_loaded_ms": 184,
-              "load_ms": 397,
-              "lcp_ms": 380,
+              "ttfb_ms": 70,
+              "fcp_ms": 180,
+              "dom_content_loaded_ms": 220,
+              "load_ms": 453,
+              "lcp_ms": 424,
               "cls": 0,
-              "transfer_bytes": 18133,
+              "transfer_bytes": 18168,
               "resource_count": 24,
-              "page_bytes": 763392
+              "page_bytes": 763434
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3915,21 +3915,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.273,
+            "time_to_real_content_s": 0.326,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/monitoring-firem-sledovani-zmen",
             "final_title": "Monitoring firem: jak sledovat změny u obchodních partnerů — Firmometr",
             "perf": {
-              "ttfb_ms": 47,
-              "fcp_ms": 104,
-              "dom_content_loaded_ms": 152,
-              "load_ms": 245,
-              "lcp_ms": 256,
+              "ttfb_ms": 63,
+              "fcp_ms": 128,
+              "dom_content_loaded_ms": 175,
+              "load_ms": 298,
+              "lcp_ms": 300,
               "cls": 0,
-              "transfer_bytes": 17625,
+              "transfer_bytes": 17674,
               "resource_count": 24,
-              "page_bytes": 18225
+              "page_bytes": 18274
             },
             "console_error_count": 0,
             "console_errors": []
@@ -3950,10 +3950,10 @@
           "final_url": "https://firmometr.cz/en/blog/monitoring-firem-sledovani-zmen",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.133,
-          "total_s": 0.135,
+          "ttfb_s": 0.085,
+          "total_s": 0.087,
           "headers": {
-            "cf-ray": "a731c22b5c6d5ec6-PDX",
+            "cf-ray": "a739858b3d2f8e82-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -3988,21 +3988,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.463,
+            "time_to_real_content_s": 0.452,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/monitoring-firem-sledovani-zmen",
             "final_title": "Company Monitoring: How to Track Business Partner Changes and Get Insolvency Alerts — Firmometr",
             "perf": {
-              "ttfb_ms": 51,
-              "fcp_ms": 140,
-              "dom_content_loaded_ms": 181,
-              "load_ms": 437,
-              "lcp_ms": 140,
+              "ttfb_ms": 76,
+              "fcp_ms": 196,
+              "dom_content_loaded_ms": 235,
+              "load_ms": 422,
+              "lcp_ms": 196,
               "cls": 0.002,
-              "transfer_bytes": 17715,
+              "transfer_bytes": 17698,
               "resource_count": 24,
-              "page_bytes": 762124
+              "page_bytes": 762056
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4025,21 +4025,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.254,
+            "time_to_real_content_s": 0.332,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/monitoring-firem-sledovani-zmen",
             "final_title": "Company Monitoring: How to Track Business Partner Changes and Get Insolvency Alerts — Firmometr",
             "perf": {
-              "ttfb_ms": 31,
-              "fcp_ms": 84,
-              "dom_content_loaded_ms": 144,
-              "load_ms": 230,
-              "lcp_ms": 84,
+              "ttfb_ms": 82,
+              "fcp_ms": 148,
+              "dom_content_loaded_ms": 215,
+              "load_ms": 277,
+              "lcp_ms": 148,
               "cls": 0.002,
-              "transfer_bytes": 17294,
+              "transfer_bytes": 17319,
               "resource_count": 24,
-              "page_bytes": 17894
+              "page_bytes": 17919
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4060,10 +4060,10 @@
           "final_url": "https://firmometr.cz/blog/solventnost-firmy",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.137,
-          "total_s": 0.14,
+          "ttfb_s": 0.15,
+          "total_s": 0.154,
           "headers": {
-            "cf-ray": "a731c23fdcfbff13-PDX",
+            "cf-ray": "a73985a0a8aec5b6-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -4098,21 +4098,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.427,
+            "time_to_real_content_s": 0.462,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/solventnost-firmy",
             "final_title": "Solventnost firmy: jak ji zdarma ověřit z rejstříků — Firmometr",
             "perf": {
-              "ttfb_ms": 66,
-              "fcp_ms": 164,
-              "dom_content_loaded_ms": 194,
-              "load_ms": 401,
-              "lcp_ms": 364,
+              "ttfb_ms": 70,
+              "fcp_ms": 192,
+              "dom_content_loaded_ms": 233,
+              "load_ms": 437,
+              "lcp_ms": 488,
               "cls": 0.014,
-              "transfer_bytes": 19501,
+              "transfer_bytes": 19612,
               "resource_count": 24,
-              "page_bytes": 764764
+              "page_bytes": 764814
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4135,21 +4135,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.275,
+            "time_to_real_content_s": 0.293,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/solventnost-firmy",
             "final_title": "Solventnost firmy: jak ji zdarma ověřit z rejstříků — Firmometr",
             "perf": {
-              "ttfb_ms": 46,
-              "fcp_ms": 108,
-              "dom_content_loaded_ms": 163,
-              "load_ms": 247,
-              "lcp_ms": 252,
+              "ttfb_ms": 34,
+              "fcp_ms": 100,
+              "dom_content_loaded_ms": 159,
+              "load_ms": 238,
+              "lcp_ms": 292,
               "cls": 0.014,
-              "transfer_bytes": 19158,
+              "transfer_bytes": 19151,
               "resource_count": 24,
-              "page_bytes": 19758
+              "page_bytes": 19751
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4170,10 +4170,10 @@
           "final_url": "https://firmometr.cz/en/blog/solventnost-firmy",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.071,
-          "total_s": 0.073,
+          "ttfb_s": 0.085,
+          "total_s": 0.088,
           "headers": {
-            "cf-ray": "a731c254592fdab7-PDX",
+            "cf-ray": "a73985b66f209951-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -4208,21 +4208,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.437,
+            "time_to_real_content_s": 0.454,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/solventnost-firmy",
             "final_title": "Company Solvency: How to Check a Czech Company for Free — Firmometr",
             "perf": {
-              "ttfb_ms": 58,
-              "fcp_ms": 144,
-              "dom_content_loaded_ms": 184,
-              "load_ms": 411,
-              "lcp_ms": 144,
+              "ttfb_ms": 88,
+              "fcp_ms": 200,
+              "dom_content_loaded_ms": 239,
+              "load_ms": 418,
+              "lcp_ms": 200,
               "cls": 0.004,
-              "transfer_bytes": 19110,
+              "transfer_bytes": 19132,
               "resource_count": 24,
-              "page_bytes": 763581
+              "page_bytes": 763548
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4245,21 +4245,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.27,
+            "time_to_real_content_s": 0.304,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/solventnost-firmy",
             "final_title": "Company Solvency: How to Check a Czech Company for Free — Firmometr",
             "perf": {
               "ttfb_ms": 64,
-              "fcp_ms": 124,
-              "dom_content_loaded_ms": 184,
-              "load_ms": 221,
-              "lcp_ms": 124,
+              "fcp_ms": 144,
+              "dom_content_loaded_ms": 208,
+              "load_ms": 252,
+              "lcp_ms": 144,
               "cls": 0.004,
-              "transfer_bytes": 18695,
+              "transfer_bytes": 18735,
               "resource_count": 24,
-              "page_bytes": 19295
+              "page_bytes": 19335
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4280,10 +4280,10 @@
           "final_url": "https://firmometr.cz/blog/ruceni-za-dph-109-zdph",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.141,
-          "total_s": 0.144,
+          "ttfb_s": 0.065,
+          "total_s": 0.067,
           "headers": {
-            "cf-ray": "a731c268bd46c654-PDX",
+            "cf-ray": "a73985cbd913c9a0-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -4318,21 +4318,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.433,
+            "time_to_real_content_s": 0.463,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/ruceni-za-dph-109-zdph",
             "final_title": "Ručení za DPH podle §109 ZDPH: jak kontrolovat dodavatele — Firmometr",
             "perf": {
-              "ttfb_ms": 58,
-              "fcp_ms": 152,
-              "dom_content_loaded_ms": 179,
-              "load_ms": 406,
-              "lcp_ms": 388,
+              "ttfb_ms": 92,
+              "fcp_ms": 200,
+              "dom_content_loaded_ms": 255,
+              "load_ms": 434,
+              "lcp_ms": 480,
               "cls": 0.001,
-              "transfer_bytes": 19504,
+              "transfer_bytes": 19479,
               "resource_count": 24,
-              "page_bytes": 764821
+              "page_bytes": 764687
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4355,21 +4355,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.264,
+            "time_to_real_content_s": 0.301,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/blog/ruceni-za-dph-109-zdph",
             "final_title": "Ručení za DPH podle §109 ZDPH: jak kontrolovat dodavatele — Firmometr",
             "perf": {
-              "ttfb_ms": 34,
-              "fcp_ms": 88,
-              "dom_content_loaded_ms": 149,
-              "load_ms": 237,
-              "lcp_ms": 240,
+              "ttfb_ms": 50,
+              "fcp_ms": 112,
+              "dom_content_loaded_ms": 178,
+              "load_ms": 273,
+              "lcp_ms": 280,
               "cls": 0.001,
-              "transfer_bytes": 18983,
+              "transfer_bytes": 19058,
               "resource_count": 24,
-              "page_bytes": 19583
+              "page_bytes": 19658
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4390,10 +4390,10 @@
           "final_url": "https://firmometr.cz/en/blog/ruceni-za-dph-109-zdph",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.117,
-          "total_s": 0.118,
+          "ttfb_s": 0.079,
+          "total_s": 0.081,
           "headers": {
-            "cf-ray": "a731c27d481ec54c-PDX",
+            "cf-ray": "a73985e12b96d6f1-IAD",
             "cache-control": "public, max-age=0, must-revalidate",
             "server": "cloudflare"
           },
@@ -4428,21 +4428,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.431,
+            "time_to_real_content_s": 0.476,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/ruceni-za-dph-109-zdph",
             "final_title": "VAT Liability Under §109: How to Check Czech Suppliers — Firmometr",
             "perf": {
-              "ttfb_ms": 58,
-              "fcp_ms": 152,
-              "dom_content_loaded_ms": 184,
-              "load_ms": 405,
-              "lcp_ms": 388,
+              "ttfb_ms": 114,
+              "fcp_ms": 212,
+              "dom_content_loaded_ms": 243,
+              "load_ms": 447,
+              "lcp_ms": 496,
               "cls": 0.001,
-              "transfer_bytes": 18994,
+              "transfer_bytes": 18961,
               "resource_count": 24,
-              "page_bytes": 763407
+              "page_bytes": 763319
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4465,21 +4465,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.253,
+            "time_to_real_content_s": 0.283,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/en/blog/ruceni-za-dph-109-zdph",
             "final_title": "VAT Liability Under §109: How to Check Czech Suppliers — Firmometr",
             "perf": {
-              "ttfb_ms": 55,
-              "fcp_ms": 112,
-              "dom_content_loaded_ms": 171,
-              "load_ms": 208,
-              "lcp_ms": 264,
+              "ttfb_ms": 56,
+              "fcp_ms": 120,
+              "dom_content_loaded_ms": 185,
+              "load_ms": 228,
+              "lcp_ms": 304,
               "cls": 0.001,
-              "transfer_bytes": 18582,
+              "transfer_bytes": 18540,
               "resource_count": 24,
-              "page_bytes": 19182
+              "page_bytes": 19140
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4500,10 +4500,10 @@
           "final_url": "https://firmometr.cz/search/27082440",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 1.725,
-          "total_s": 1.727,
+          "ttfb_s": 1.367,
+          "total_s": 1.37,
           "headers": {
-            "cf-ray": "a731c291cdad7ea2-PDX",
+            "cf-ray": "a73985f69c31cc13-IAD",
             "server": "cloudflare"
           },
           "cookies_set": [],
@@ -4537,21 +4537,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.954,
+            "time_to_real_content_s": 1.321,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/27082440",
             "final_title": "Alza.cz a.s. (IČO 27082440) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 728,
-              "fcp_ms": 756,
-              "dom_content_loaded_ms": 806,
-              "load_ms": 922,
-              "lcp_ms": 756,
+              "ttfb_ms": 1005,
+              "fcp_ms": 1048,
+              "dom_content_loaded_ms": 1094,
+              "load_ms": 1295,
+              "lcp_ms": 1048,
               "cls": 0.379,
-              "transfer_bytes": 15725,
+              "transfer_bytes": 15657,
               "resource_count": 36,
-              "page_bytes": 971164
+              "page_bytes": 971022
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4575,21 +4575,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.461,
+            "time_to_real_content_s": 0.68,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/27082440",
             "final_title": "Alza.cz a.s. (IČO 27082440) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 244,
-              "fcp_ms": 280,
-              "dom_content_loaded_ms": 313,
-              "load_ms": 432,
-              "lcp_ms": 280,
+              "ttfb_ms": 474,
+              "fcp_ms": 528,
+              "dom_content_loaded_ms": 556,
+              "load_ms": 641,
+              "lcp_ms": 528,
               "cls": 0.379,
-              "transfer_bytes": 15256,
+              "transfer_bytes": 15300,
               "resource_count": 36,
-              "page_bytes": 17562
+              "page_bytes": 17606
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4601,10 +4601,8 @@
     {
       "url": "https://firmometr.cz/search/25596641",
       "tier": "light",
-      "verdict": "WARN",
-      "reasons": [
-        "HTTP[chrome] slow TTFB 2.052 s"
-      ],
+      "verdict": "OK",
+      "reasons": [],
       "http": [
         {
           "ua": "chrome",
@@ -4612,10 +4610,10 @@
           "final_url": "https://firmometr.cz/search/25596641",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 2.052,
-          "total_s": 2.053,
+          "ttfb_s": 1.423,
+          "total_s": 1.425,
           "headers": {
-            "cf-ray": "a731c2b89cdc9873-PDX",
+            "cf-ray": "a73986230de9d42d-IAD",
             "server": "cloudflare"
           },
           "cookies_set": [],
@@ -4649,21 +4647,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 1.808,
+            "time_to_real_content_s": 1.452,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/25596641",
             "final_title": "ZERO Brno s.r.o. (IČO 25596641) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 1579,
-              "fcp_ms": 1616,
-              "dom_content_loaded_ms": 1662,
-              "load_ms": 1774,
-              "lcp_ms": 1616,
+              "ttfb_ms": 1213,
+              "fcp_ms": 1248,
+              "dom_content_loaded_ms": 1307,
+              "load_ms": 1412,
+              "lcp_ms": 1248,
               "cls": 0.125,
-              "transfer_bytes": 15399,
+              "transfer_bytes": 15424,
               "resource_count": 36,
-              "page_bytes": 970195
+              "page_bytes": 970486
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4687,21 +4685,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.455,
+            "time_to_real_content_s": 0.844,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/25596641",
             "final_title": "ZERO Brno s.r.o. (IČO 25596641) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 281,
-              "fcp_ms": 316,
-              "dom_content_loaded_ms": 344,
-              "load_ms": 427,
-              "lcp_ms": 316,
+              "ttfb_ms": 639,
+              "fcp_ms": 696,
+              "dom_content_loaded_ms": 724,
+              "load_ms": 810,
+              "lcp_ms": 696,
               "cls": 0.125,
-              "transfer_bytes": 15019,
+              "transfer_bytes": 15002,
               "resource_count": 36,
-              "page_bytes": 16624
+              "page_bytes": 16607
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4722,10 +4720,10 @@
           "final_url": "https://firmometr.cz/search/45274649",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 1.08,
-          "total_s": 1.081,
+          "ttfb_s": 1.366,
+          "total_s": 1.368,
           "headers": {
-            "cf-ray": "a731c2e6c900c895-PDX",
+            "cf-ray": "a73986539f0e2064-IAD",
             "server": "cloudflare"
           },
           "cookies_set": [],
@@ -4759,21 +4757,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.502,
+            "time_to_real_content_s": 0.74,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/45274649",
             "final_title": "ČEZ, a. s. (IČO 45274649) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 282,
-              "fcp_ms": 312,
-              "dom_content_loaded_ms": 361,
-              "load_ms": 469,
-              "lcp_ms": 312,
+              "ttfb_ms": 437,
+              "fcp_ms": 476,
+              "dom_content_loaded_ms": 525,
+              "load_ms": 707,
+              "lcp_ms": 476,
               "cls": 0.34,
-              "transfer_bytes": 15749,
+              "transfer_bytes": 15776,
               "resource_count": 36,
-              "page_bytes": 974878
+              "page_bytes": 975119
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4797,21 +4795,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.476,
+            "time_to_real_content_s": 0.835,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/45274649",
             "final_title": "ČEZ, a. s. (IČO 45274649) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 254,
-              "fcp_ms": 292,
-              "dom_content_loaded_ms": 317,
-              "load_ms": 445,
-              "lcp_ms": 292,
+              "ttfb_ms": 636,
+              "fcp_ms": 680,
+              "dom_content_loaded_ms": 714,
+              "load_ms": 807,
+              "lcp_ms": 680,
               "cls": 0.34,
-              "transfer_bytes": 15279,
+              "transfer_bytes": 15329,
               "resource_count": 36,
-              "page_bytes": 21217
+              "page_bytes": 21267
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4832,10 +4830,10 @@
           "final_url": "https://firmometr.cz/search/00177041",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.604,
-          "total_s": 0.606,
+          "ttfb_s": 0.44,
+          "total_s": 0.442,
           "headers": {
-            "cf-ray": "a731c306ab925913-PDX",
+            "cf-ray": "a739867c7cfaf331-IAD",
             "server": "cloudflare"
           },
           "cookies_set": [],
@@ -4869,21 +4867,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.512,
+            "time_to_real_content_s": 0.723,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/00177041",
             "final_title": "Škoda Auto a.s. (IČO 00177041) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 277,
-              "fcp_ms": 304,
-              "dom_content_loaded_ms": 352,
-              "load_ms": 478,
-              "lcp_ms": 304,
+              "ttfb_ms": 426,
+              "fcp_ms": 464,
+              "dom_content_loaded_ms": 511,
+              "load_ms": 690,
+              "lcp_ms": 464,
               "cls": 0.335,
-              "transfer_bytes": 15764,
+              "transfer_bytes": 15767,
               "resource_count": 36,
-              "page_bytes": 972301
+              "page_bytes": 972232
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4907,21 +4905,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.45,
+            "time_to_real_content_s": 0.503,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/00177041",
             "final_title": "Škoda Auto a.s. (IČO 00177041) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 268,
-              "fcp_ms": 304,
-              "dom_content_loaded_ms": 334,
-              "load_ms": 421,
-              "lcp_ms": 304,
+              "ttfb_ms": 309,
+              "fcp_ms": 356,
+              "dom_content_loaded_ms": 384,
+              "load_ms": 472,
+              "lcp_ms": 356,
               "cls": 0.335,
-              "transfer_bytes": 15308,
-              "resource_count": 38,
-              "page_bytes": 19312
+              "transfer_bytes": 15302,
+              "resource_count": 36,
+              "page_bytes": 18706
             },
             "console_error_count": 0,
             "console_errors": []
@@ -4942,10 +4940,10 @@
           "final_url": "https://firmometr.cz/search/60193336",
           "status": 200,
           "redirects": [],
-          "ttfb_s": 0.575,
-          "total_s": 0.577,
+          "ttfb_s": 0.477,
+          "total_s": 0.48,
           "headers": {
-            "cf-ray": "a731c323688ab1c2-PDX",
+            "cf-ray": "a739869ef829d6f3-IAD",
             "server": "cloudflare"
           },
           "cookies_set": [],
@@ -4979,21 +4977,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.502,
+            "time_to_real_content_s": 0.835,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/60193336",
             "final_title": "O2 Czech Republic a.s. (IČO 60193336) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 275,
-              "fcp_ms": 308,
-              "dom_content_loaded_ms": 358,
-              "load_ms": 465,
-              "lcp_ms": 308,
+              "ttfb_ms": 427,
+              "fcp_ms": 464,
+              "dom_content_loaded_ms": 519,
+              "load_ms": 759,
+              "lcp_ms": 464,
               "cls": 0.756,
-              "transfer_bytes": 15738,
+              "transfer_bytes": 15619,
               "resource_count": 36,
-              "page_bytes": 973710
+              "page_bytes": 973517
             },
             "console_error_count": 0,
             "console_errors": []
@@ -5017,21 +5015,21 @@
               "mentions_forpsi": false
             },
             "challenge_seen": false,
-            "time_to_real_content_s": 0.443,
+            "time_to_real_content_s": 0.528,
             "stuck_on_challenge": false,
             "final_status": 200,
             "final_url": "https://firmometr.cz/search/60193336",
             "final_title": "O2 Czech Republic a.s. (IČO 60193336) – insolvence, DPH, rejstřík | Firmometr",
             "perf": {
-              "ttfb_ms": 244,
-              "fcp_ms": 292,
-              "dom_content_loaded_ms": 315,
-              "load_ms": 384,
-              "lcp_ms": 292,
+              "ttfb_ms": 272,
+              "fcp_ms": 316,
+              "dom_content_loaded_ms": 349,
+              "load_ms": 492,
+              "lcp_ms": 316,
               "cls": 0.756,
-              "transfer_bytes": 15248,
+              "transfer_bytes": 15196,
               "resource_count": 36,
-              "page_bytes": 20087
+              "page_bytes": 20035
             },
             "console_error_count": 0,
             "console_errors": []
